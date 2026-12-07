@@ -2,12 +2,9 @@
 
 > Verification is free and public: signed measurement cards and live verification at **https://councilof.ai** — measurement, not certification.
 
-[![MCP Scorecard: 90/100](https://img.shields.io/badge/proofof.ai-90%2F100-5b21b6)](https://proofof.ai/scorecard/dora-compliance-mcp.html)
-
 # Dora Compliance MCP
 
-[![Council of AI](https://img.shields.io/badge/MEOK-AI%20Labs-667eea)](https://councilof.ai)
-[![PAYG enabled](https://img.shields.io/badge/PAYG-%C2%A30.05%2Fcall-7c3aed?logo=stripe&logoColor=white&labelColor=1a1a2e)](https://councilof.ai/payg)
+[![MEOK AI Labs](https://img.shields.io/badge/MEOK-AI%20Labs-667eea)](https://meok.ai)
 [![License](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![PyPI](https://img.shields.io/badge/PyPI-Install-3775a9)](https://pypi.org/project/dora_compliance_mcp/)
 
@@ -45,9 +42,6 @@ export MEOK_PAYG_KEY="your_topup_token"
 - **USDC on Base L2 accepted** — set `MEOK_X402_RECEIVER` and pay via stablecoin.
 - **Backward-compatible** — when `MEOK_PAYG_KEY` is unset, behaviour is unchanged.
 
-**Get a token**: [councilof.ai/payg](https://councilof.ai/payg) (£10 / £50 / £200 top-up tiers).
-
-
 ## ✨ Features
 
 - MCP protocol compliant
@@ -78,9 +72,6 @@ Need help getting compliant? **[Book a free 15-min diagnostic →](mailto:nichol
 
 Need custom development, SLA guarantees, or white-label deployment?
 
-
-[View Pricing →](https://councilof.ai/payg) | [Contact Sales →](mailto:sales@councilof.ai)
-
 ## 🤝 Part of the MEOK Ecosystem
 
 This server is part of the **[Council of AI](https://councilof.ai)** ecosystem — 26 PyPI packages · ~public measurement tools.
@@ -101,7 +92,6 @@ MIT © [CSOAI-ORG](https://github.com/CSOAI-ORG)
 <p align="center">
   <sub>Built with 💜 by <a href="https://councilof.ai">Council of AI</a> · UK Companies House 16939677</sub>
 </p>
-
 
 ## Configuration
 
