@@ -23,7 +23,7 @@ dependencies = ["mcp>=1.0.0"]
 [project.urls]
 Homepage = "https://meok.ai"
 Repository = "https://github.com/CSOAI-ORG/dora-compliance-mcp"
-Documentation = "https://meok.ai/docs/dora"
+Documentation = "https://meok.ai"
 
 [tool.hatch.build.targets.wheel]
 packages = ["."]
