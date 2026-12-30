@@ -116,3 +116,13 @@ Once configured, ask your assistant, for example:
 - "Use `classify_entity` to …"
 - "Use `list_pillars` to …"
 - "Use `audit_pillar` to …"
+
+## Optional evidence export
+
+For an ICT supplier review, inspect the available records and their dates before ordering an export for your evidence file.
+
+1. [Preview the Council of AI records for free](https://councilof.ai/api/evidence-bundle?obligation=dora). Check the scope, card dates and gaps.
+2. [Request a live x402 quote for the OSCAL bundle](https://councilof.ai/api/evidence-bundle?obligation=dora&bundle=1). An unpaid GET returns HTTP 402. Opening the link does not transfer funds.
+3. If the records are useful, review the amount, recipient and network in the challenge. Only retry with an authorised x402 client after approving the payment. [Buyer guide](https://councilof.ai/x402-buyer-guide.html)
+
+The export is a separate Council of AI service. It assembles existing evidence and does not certify compliance or validate credentials. No purchase is required to use this repository.
